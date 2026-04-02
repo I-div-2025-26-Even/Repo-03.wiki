@@ -6,7 +6,7 @@ It integrates **mechanical systems, embedded electronics, and programming** to r
 
 ---
 
-## 🔍 Background Research
+🔍 Background Research
 
 ### 🤖 Robotics in Religious Practices
 - Robots have already been used to perform aarti using robotic arms that move lamps in circular motion.
@@ -18,7 +18,7 @@ It integrates **mechanical systems, embedded electronics, and programming** to r
 
 ---
 
-### 🏗️ Existing Aarti Robot Implementations
+ 🏗️ Existing Aarti Robot Implementations
 - Robots developed in India can:
   - Perform aarti automatically
   - Ring bells and play traditional instruments
@@ -29,7 +29,7 @@ It integrates **mechanical systems, embedded electronics, and programming** to r
 
 ---
 
-### ⚙️ Mechanical Mechanisms Used
+ ⚙️ Mechanical Mechanisms Used
 Typical mechanisms involved in Aarti machines:
 
 - **Rotating Disc Mechanism** → Circular motion for aarti plate  
@@ -43,7 +43,7 @@ Typical mechanisms involved in Aarti machines:
 
 ---
 
-### 🔌 Control Systems & Electronics
+ 🔌 Control Systems & Electronics
 - Microcontrollers (e.g., ATmega8, Arduino)
 - Motor drivers for controlling rotation
 - Sensors for automation (optional)
@@ -57,7 +57,7 @@ Example:
 
 ---
 
-### 🔊 Additional Features in Advanced Systems
+ 🔊 Additional Features in Advanced Systems
 - Automatic bell ringing
 - Playing devotional music (speaker integration)
 - One-touch operation
@@ -68,7 +68,7 @@ Example:
 
 ---
 
-## 🧠 Key Insights (Don’t Ignore This)
+🧠 Key Insights
 - Automation improves **consistency and precision** in rituals  
 - Reduces **human effort and fatigue**  
 - Useful for:
@@ -80,26 +80,26 @@ But:
 
 ---
 
-## ⚙️ Possible System Design for Poojari Bot
+⚙️ Possible System Design for Poojari Bot
 
 ### 🔩 Mechanical Subsystems
 - Rotating Aarti Plate (Motor + Gear)
 - Bell Mechanism (Cam-based or Solenoid)
 - Flower Shower Mechanism (Servo-controlled)
 
-### 🔌 Electronics
+# 🔌 Electronics
 - Microcontroller (Arduino / ATmega)
 - Motor Driver (L298N)
 - Power Supply Unit
 
-### 💻 Software
+ 💻 Software
 - Embedded C / Arduino Code
 - Predefined Aarti motion sequences
 - Timer-based automation
 
 ---
 
-## 🚀 Future Improvements
+ 🚀 Future Improvements
 - Voice-controlled Aarti (AI integration)
 - Mobile app control
 - Vision-based idol detection
@@ -107,7 +107,7 @@ But:
 
 ---
 
-## 📚 Conclusion
+ 📚 Conclusion
 The Poojari Bot is a fusion of **tradition and engineering**, combining:
 - Mechanical design  
 - Embedded systems  
